@@ -1,0 +1,20 @@
+Recall      Riconoscere più positivi possibile	                
+Precision   Evitare falsi positivi	                            
+F1-score    Bilanciare Precision e Recall	                    
+F2-score    Privilegiare Recall senza ignorare Precision	    
+ROC-AUC     Valutare la capacità generale di distinguere le classi	
+Accuracy    Valutare la proporzione complessiva di risposte corrette	
+
+Accuracy	0.90	Il 90% delle classificazioni è corretto.
+Precision	0.80	L'80% delle persone classificate come malate è realmente malato.
+Recall	    0.60	Abbiamo riconosciuto soltanto il 60% delle persone realmente malate.
+F1-score	0.69	L'equilibrio tra Precision e Recall è migliorabile.
+ROC-AUC	    0.85	Il modello ha una buona capacità di distinguere malati e sani.
+
+Accuracy		Quante previsioni sono corrette
+Precision		Quanto sono affidabili le previsioni positive
+Recall (TPR)	Quanti positivi reali abbiamo riconosciuto
+F1-score		Equilibrio tra Precision e Recall
+F2-score		Equilibrio con maggiore importanza al Recall
+ROC-AUC	    	Capacità di distinguere le due classi
+FPR	        	Proporzione di negativi classificati erroneamente come positivi

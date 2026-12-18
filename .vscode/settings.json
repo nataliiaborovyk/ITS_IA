@@ -1,3 +1,10 @@
 {
-    "python-envs.defaultEnvManager": "ms-python.python:venv"
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    
+    "python.analysis.ignore": [
+        "**/skl.py",
+        "**/pd.py",
+        "**/plt.py"
+    ]
+
 }
